@@ -152,11 +152,11 @@
     "success": "下载完成"
   },
   "footer": {
-    "moiusite_TG": "Tg-个人频道",
-    "moiusite_URL": "Moiusite博客",
-    "moiusite_MAIL": "报错/投诉邮箱",
+    "miousite_TG": "Tg-个人频道",
+    "miousite_URL": "Miousite博客",
+    "miousite_MAIL": "报错/投诉邮箱",
     "powered_by_1": " ",
-    "powered_by_2": "Moiusite-Alist-web",
+    "powered_by_2": "Miousite AList Web",
     "powered_by_3": "强力驱动",
     "LICENSE": "遵循 AGPL-3.0协议"
   },

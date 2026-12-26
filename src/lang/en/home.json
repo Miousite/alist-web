@@ -152,11 +152,11 @@
     "success": "Download completed"
   },
   "footer": {
-    "moiusite_TG": "Telegram",
-    "moiusite_URL": "Moiusite Blog",
-    "moiusite_MAIL": "Report to me",
+    "miousite_TG": "Telegram",
+    "miousite_URL": "Miousite Blog",
+    "miousite_MAIL": "Report to me",
     "powered_by_1": "Powered by",
-    "powered_by_2": "Moiusite-AList-web",
+    "powered_by_2": "Miousite AList Web",
     "powered_by_3": " ",
     "LICENSE": "AGPL-3.0"
   },

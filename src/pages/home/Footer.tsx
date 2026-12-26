@@ -7,15 +7,15 @@ export const Footer = () => {
     <VStack class="footer" w="$full" py="$4">
       <HStack spacing="$1">
         <Anchor href="https://www.umbrao.com" external>
-          {t("home.footer.moiusite_URL")}
+          {t("home.footer.miousite_URL")}
         </Anchor>
         <span>|</span>
         <Anchor href="https://t.me/+yAwNL_m2qkA0Mjg9" external>
-          {t("home.footer.moiusite_TG")}
+          {t("home.footer.miousite_TG")}
         </Anchor>
         <span>|</span>
         <Anchor href="mailto:Support@umbrao.com" external>
-          {t("home.footer.moiusite_MAIL")}
+          {t("home.footer.miousite_MAIL")}
         </Anchor>
       </HStack>
       <HStack spacing="$1">
@@ -27,7 +27,7 @@ export const Footer = () => {
         </Anchor>
         <span>|</span>
         {t("home.footer.powered_by_1")}
-        <Anchor href="https://github.com/Moiusite/Moiusite-alist-web" external>
+        <Anchor href="https://github.com/Miousite/alist-web" external>
           {t("home.footer.powered_by_2")}
         </Anchor>
         {t("home.footer.powered_by_3")}
